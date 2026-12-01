@@ -1,5 +1,29 @@
+# Terraform working directory
 .terraform/
-*.tfstate*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files
 *.tfvars
-*.pem
+*.tfvars.json
+
+# Terraform plan files
 tfplan
+*.tfplan
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Private keys and credentials
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
